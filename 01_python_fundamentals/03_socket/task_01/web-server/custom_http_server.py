@@ -26,7 +26,6 @@ class CustomHTTPServer:
             log.exception(e)
 
 
-
 if __name__ == "__main__":
     chs = CustomHTTPServer('localhost', 8080)
     chs.create_server()

@@ -4,3 +4,18 @@
 2026-11-13 21:11:31,891 - INFO - CONNECTION - 127.0.0.1:59574
 2026-11-13 21:11:32,374 - INFO - CONNECTION - 127.0.0.1:59575
 2026-11-13 21:13:29,257 - INFO - CONNECTION - 127.0.0.1:59606
+2026-11-13 22:06:57,834 - INFO - CONNECTION - 127.0.0.1:60349
+2026-11-13 22:07:00,317 - INFO - CONNECTION - 127.0.0.1:60350
+2026-11-13 22:07:01,613 - INFO - CONNECTION - 127.0.0.1:60351
+2026-11-13 22:10:45,900 - INFO - CONNECTION - 127.0.0.1:60505
+2026-11-13 23:25:39,769 - INFO - CONNECTION - 127.0.0.1:61320
+2026-11-16 23:08:37,480 - INFO - CONNECTION - 127.0.0.1:54133
+2026-11-16 23:08:43,766 - ERROR - not enough values to unpack (expected 3, got 0)
+Traceback (most recent call last):
+  File "/Users/min/PycharmProjects/python-express/01_python_fundamentals/03_socket/task_01/web-server/custom_http_handler.py", line 18, in parse_request
+    method, path, version = self.parse_request_line(rfile)
+                            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/min/PycharmProjects/python-express/01_python_fundamentals/03_socket/task_01/web-server/custom_http_handler.py", line 29, in parse_request_line
+    method, path, version = request.decode('utf-8').split()
+    ^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 0)
