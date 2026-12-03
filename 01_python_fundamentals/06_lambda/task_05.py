@@ -30,6 +30,8 @@ def combine_filter(*filters):
 
 
 age_filter = single_filter("age", "gt", 26)
-salary_filter = single_filter("salary", "lt", 6000)
-combined = combine_filter(age_filter, salary_filter)
-print(list(filter(combined, users)))
+list_ = []
+for user in users:
+    if age_filter(user):
+        list_.append(user)
+print(list_)
